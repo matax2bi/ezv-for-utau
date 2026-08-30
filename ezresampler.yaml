@@ -1,0 +1,13 @@
+# ezresampler resampler manifest — OpenUtau 익스프레션 UI 노출용
+# (exe 와 같은 폴더, 같은 이름의 .yaml)
+# norm = OpenUtau 내장 기본 익스프레션(normalize, flag P)과 동일 abbr — 중복 생성 방지
+expressions:
+  norm:
+    name: normalize
+    abbr: norm
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 86
+    is_flag: true
+    flag: P
